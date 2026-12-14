@@ -8,7 +8,7 @@ client = TestClient(app)
 def test_healthz_returns_ok():
     response = client.get("/healthz")
     assert response.status_code == 200
-    assert response.json() == {"status": "ok"}
+    assert response.json() == {"status": "healthy"}
 
 
 def test_create_then_fetch_payment():

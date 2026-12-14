@@ -17,7 +17,7 @@ class PaymentRequest(BaseModel):
 
 @app.get("/healthz")
 def healthz():
-    return {"status": "ok"}
+    return {"status": "healthy"}
 
 
 @app.get("/readyz")
